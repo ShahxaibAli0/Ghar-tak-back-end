@@ -1,0 +1,117 @@
+{
+  "workers": {
+    "electrical_engineer": {
+      "worker1": {
+        "name": "Ali Khan",
+        "email": "ali.khan@email.com",
+        "phone": "+923001111111",
+        "rating": 4.8,
+        "comments": ["Very professional", "Solved wiring issue quickly"]
+      },
+      "worker2": {
+        "name": "Bilal Ahmed",
+        "email": "bilal.ahmed@email.com",
+        "phone": "+923002222222",
+        "rating": 4.6,
+        "comments": ["Installed lights perfectly", "Very polite"]
+      },
+      "worker3": {
+        "name": "Zain Malik",
+        "email": "zain.malik@email.com",
+        "phone": "+923003333333",
+        "rating": 4.7,
+        "comments": ["Quick service", "Highly skilled"]
+      },
+      "worker4": {
+        "name": "Usman Raza",
+        "email": "usman.raza@email.com",
+        "phone": "+923004444444",
+        "rating": 4.5,
+        "comments": ["Good experience", "Affordable service"]
+      },
+      "worker5": {
+        "name": "Hassan Tariq",
+        "email": "hassan.tariq@email.com",
+        "phone": "+923005555555",
+        "rating": 4.9,
+        "comments": ["Excellent electrician", "Very professional"]
+      }
+    },
+
+    "it_engineer": {
+      "worker1": {
+        "name": "Ahmed Ali",
+        "email": "ahmed.ali@email.com",
+        "phone": "+923006666666",
+        "rating": 4.7,
+        "comments": ["Solved network issue", "Very knowledgeable"]
+      },
+      "worker2": {
+        "name": "Saad Khan",
+        "email": "saad.khan@email.com",
+        "phone": "+923007777777",
+        "rating": 4.6,
+        "comments": ["Fixed server problem", "Fast service"]
+      },
+      "worker3": {
+        "name": "Farhan Malik",
+        "email": "farhan.malik@email.com",
+        "phone": "+923008888888",
+        "rating": 4.9,
+        "comments": ["Expert developer", "Highly recommended"]
+      },
+      "worker4": {
+        "name": "Danish Sheikh",
+        "email": "danish.sheikh@email.com",
+        "phone": "+923009999999",
+        "rating": 4.5,
+        "comments": ["Resolved laptop issue", "Good communication"]
+      },
+      "worker5": {
+        "name": "Hamza Qureshi",
+        "email": "hamza.qureshi@email.com",
+        "phone": "+923001212121",
+        "rating": 4.8,
+        "comments": ["Very helpful", "Great IT support"]
+      }
+    },
+
+    "carpenter_engineer": {
+      "worker1": {
+        "name": "Imran Shah",
+        "email": "imran.shah@email.com",
+        "phone": "+923002323232",
+        "rating": 4.6,
+        "comments": ["Great furniture work", "Strong finishing"]
+      },
+      "worker2": {
+        "name": "Rizwan Akhtar",
+        "email": "rizwan.akhtar@email.com",
+        "phone": "+923003434343",
+        "rating": 4.7,
+        "comments": ["Very skilled carpenter", "Clean work"]
+      },
+      "worker3": {
+        "name": "Naveed Iqbal",
+        "email": "naveed.iqbal@email.com",
+        "phone": "+923004545454",
+        "rating": 4.5,
+        "comments": ["Good cabinet work", "Affordable price"]
+      },
+      "worker4": {
+        "name": "Sajid Hussain",
+        "email": "sajid.hussain@email.com",
+        "phone": "+923005656565",
+        "rating": 4.8,
+        "comments": ["Amazing woodwork", "Very experienced"]
+      },
+      "worker5": {
+        "name": "Kashif Mehmood",
+        "email": "kashif.mehmood@email.com",
+        "phone": "+923006767676",
+        "rating": 4.6,
+        "comments": ["Good finishing", "Professional behavior"]
+      }
+    }
+  }
+}
